@@ -1,5 +1,5 @@
 {
-  "retrieved_at_utc": "2026-12-04T16:11:59Z",
+  "retrieved_at_utc": "2026-12-05T16:28:43Z",
   "sample": {
     "file": "data/sample/blocklist.txt",
     "entries": 200,
@@ -11,7 +11,7 @@
   "full_feed": {
     "entries": 2305,
     "unique_ipv4_addresses_at_last_snapshot": 6486522,
-    "last_snapshot_date_utc": "2026-12-04",
+    "last_snapshot_date_utc": "2026-12-05",
     "access": "commercial subscription, https://threatlistpro.com"
   },
   "ip_version": 4
